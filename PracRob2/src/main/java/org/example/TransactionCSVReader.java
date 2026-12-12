@@ -9,10 +9,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Утилітний клас для зчитування транзакцій із CSV (локальний файл або URL).
- * Клас абстрактний, а всі методи статичні, тому створювати екземпляри не потрібно.
- */
+
 public abstract class TransactionCSVReader {
 
     private TransactionCSVReader() {}
